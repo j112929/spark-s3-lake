@@ -1,0 +1,1 @@
+{"type":"struct","fields":[{"name":"id","type":"long","nullable":false,"metadata":{}},{"name":"event_date","type":"date","nullable":false,"metadata":{}},{"name":"payload","type":"string","nullable":true,"metadata":{}}]}
